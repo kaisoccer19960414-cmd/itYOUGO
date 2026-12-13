@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/79631e60-d5e1-4738-96dd-3e27ec8f8f03
+
 # DLL (Dynamic Link Library)
 
 > 一言で言うと: **プログラムが動くときに、必要な部品を、あとから借りてくる仕組みです。**
